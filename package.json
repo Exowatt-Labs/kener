@@ -139,7 +139,7 @@
     "flexsearch": "^0.8.212",
     "front-matter": "^4.0.2",
     "gamedig": "^5.3.2",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "heic-convert": "^2.1.0",
     "highlight.js": "^11.11.1",
     "ioredis": "^5.8.2",
