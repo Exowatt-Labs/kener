@@ -126,7 +126,7 @@
     "bcrypt": "^6.0.0",
     "better-sqlite3": "^12.5.0",
     "bits-ui": "^2.14.4",
-    "bullmq": "^5.66.2",
+    "bullmq": "^6.9.0",
     "cheerio": "^1.1.2",
     "croner": "^9.1.0",
     "date-fns": "^4.1.0",
